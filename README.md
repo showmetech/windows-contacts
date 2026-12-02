@@ -15,9 +15,11 @@ A consulta usa leitura. A função opcional Entre contas exige consentimento e p
 
 Outlook/iCloud depende do perfil do Outlook clássico; confirmação local não prova propagação à nuvem. VCF é importação manual. Não há login direto Samsung, Apple ou Microsoft nessa versão.
 
-## Validação da versão 1.6.2
+## Validação da versão 1.6.3
 
-Os executáveis finais passaram por 256 verificações em x64 e 256 em x86, com dados fictícios. Os três pacotes MSIX foram gerados e auditados sem dados pessoais detectados. ARM64 foi compilado, sem execução em máquina ARM. O teste de instalação MSIX em ambiente limpo e a certificação desta versão ainda estão pendentes. Esses resultados não equivalem a compatibilidade universal nem aprovação da Store.
+Os executáveis finais passaram por 259 verificações em x64 e 259 em x86, com dados fictícios. Os três pacotes MSIX foram gerados; a auditoria de 1.432 arquivos não encontrou os dados pessoais conhecidos nem padrões de credenciais verificados. ARM64 foi compilado, sem execução em máquina ARM. O teste de instalação MSIX em ambiente limpo e a certificação desta versão ainda estão pendentes. Esses resultados não equivalem a compatibilidade universal nem aprovação da Store.
+
+A versão local 1.6.3 continua a leitura das agendas acessíveis quando um repositório do Outlook falha. Preserva o cache das agendas indisponíveis e informa a sincronização parcial; não mascara a falha como sucesso completo. A recuperação do repositório no Outlook/iCloud pode exigir intervenção do usuário.
 
 ## Distribuição
 
